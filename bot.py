@@ -47,8 +47,8 @@ logging.basicConfig(
 logger = logging.getLogger("RadualphEnterpriseHost")
 
 BOT_TOKEN = os.getenv("BOT_TOKEN", "8738739768:AAHXCnbQv4zQ3WF-S-xRygORMCRakyOBgDY")
-OWNER_ID_ENV = os.getenv("OWNER_ID", "5471083342")
-PAYOUT_CHANNEL_ENV = os.getenv("PAYOUT_CHANNEL_ID", "-1004437555777")
+OWNER_ID_ENV = os.getenv("OWNER_ID", "8551690679")
+PAYOUT_CHANNEL_ENV = os.getenv("PAYOUT_CHANNEL_ID", "-1005820858322")
 MAIN_CHANNEL_USERNAME = os.getenv("MAIN_CHANNEL", "@cyphercpm")
 
 if not BOT_TOKEN:
